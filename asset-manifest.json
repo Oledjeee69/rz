@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/rz/static/css/main.869ee58a.css",
+    "main.js": "/rz/static/js/main.ab160edb.js",
+    "static/media/green-portal.png": "/rz/static/media/green-portal.a218ca229093de6f08d2.png",
+    "static/media/widget-logo.png": "/rz/static/media/widget-logo.42c8df0b92603ef2e2e2.png",
+    "index.html": "/rz/index.html",
+    "main.869ee58a.css.map": "/rz/static/css/main.869ee58a.css.map",
+    "main.ab160edb.js.map": "/rz/static/js/main.ab160edb.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.869ee58a.css",
+    "static/js/main.ab160edb.js"
+  ]
+}
