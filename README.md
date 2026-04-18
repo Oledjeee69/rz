@@ -13,4 +13,8 @@
 
 ## Деплой на GitHub Pages
 
-После настройки поля `homepage` в `package.json` под ваш репозиторий: `npm run deploy`.
+1. Убедитесь, что в `package.json` задано:
+   - `homepage`: `https://oledjeee69.github.io/rz`
+2. Первый деплой:
+   - `npm run deploy`
+3. В GitHub откройте Settings → Pages и убедитесь, что Source = `gh-pages` branch.
